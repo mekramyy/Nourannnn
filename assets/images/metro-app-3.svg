@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="400" viewBox="0 0 600 400">
+  <rect width="600" height="400" fill="#0d0f12"/>
+  <rect x="220" y="40" width="160" height="320" rx="20" fill="#1e293b" stroke="#599692" stroke-width="2"/>
+  <rect x="235" y="70" width="130" height="240" rx="4" fill="#11172a"/>
+  <rect x="250" y="85" width="100" height="50" rx="8" fill="#599692" opacity="0.25"/>
+  <rect x="250" y="150" width="100" height="10" rx="5" fill="#626c7d" opacity="0.4"/>
+  <rect x="250" y="170" width="70" height="10" rx="5" fill="#626c7d" opacity="0.3"/>
+  <rect x="250" y="195" width="100" height="35" rx="8" fill="#6049ea" opacity="0.2"/>
+  <rect x="250" y="245" width="100" height="35" rx="8" fill="#c91b68" opacity="0.15"/>
+  <text x="300" y="385" text-anchor="middle" fill="#626c7d" font-family="Inter,sans-serif" font-size="14">Metro App - Screen 3</text>
+</svg>

@@ -1,0 +1,848 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Nouran Waheeb — Software Engineering Student & Flutter Mobile Developer. Building cross-platform mobile applications with clean architecture and user-centered design.">
+  <meta name="keywords" content="Flutter Developer, Mobile App Developer, Software Engineering, Nouran Waheeb, Cross-Platform, Dart">
+  <meta name="author" content="Nouran Waheeb">
+  <meta property="og:title" content="Nouran Waheeb | Flutter Mobile Developer">
+  <meta property="og:description" content="Software Engineering student specializing in Flutter mobile development.">
+  <meta property="og:type" content="website">
+  <title>Nouran Waheeb | Flutter Mobile Developer</title>
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="stylesheet" href="css/animations.css">
+</head>
+<body>
+  <!-- Loading Screen -->
+  <div id="loader" class="loader" aria-hidden="true">
+    <div class="loader-content">
+      <div class="loader-logo">NW</div>
+      <div class="loader-bar"><div class="loader-progress"></div></div>
+      <p class="loader-text">Loading Portfolio...</p>
+    </div>
+  </div>
+
+  <!-- Scroll Progress -->
+  <div class="scroll-progress" role="progressbar" aria-label="Page scroll progress">
+    <div class="scroll-progress-bar" id="scrollProgressBar"></div>
+  </div>
+
+  <!-- Navigation -->
+  <header class="header" id="header">
+    <nav class="nav container" aria-label="Main navigation">
+      <a href="#hero" class="nav-logo" aria-label="Home">
+        <span class="logo-text">NW</span>
+        <span class="logo-dot"></span>
+      </a>
+
+      <ul class="nav-menu" id="navMenu">
+        <li><a href="#about" class="nav-link" data-section="about">About</a></li>
+        <li><a href="#education" class="nav-link" data-section="education">Education</a></li>
+        <li><a href="#skills" class="nav-link" data-section="skills">Skills</a></li>
+        <li><a href="#experience" class="nav-link" data-section="experience">Experience</a></li>
+        <li><a href="#services" class="nav-link" data-section="services">Services</a></li>
+        <li><a href="#projects" class="nav-link" data-section="projects">Projects</a></li>
+        <li><a href="#achievements" class="nav-link" data-section="achievements">Achievements</a></li>
+        <li><a href="#contact" class="nav-link nav-link--cta" data-section="contact">Contact</a></li>
+      </ul>
+
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle menu" aria-expanded="false">
+        <span class="hamburger"></span>
+      </button>
+    </nav>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section id="hero" class="hero section" aria-label="Hero">
+      <div class="hero-bg">
+        <div class="floating-shape shape-1"></div>
+        <div class="floating-shape shape-2"></div>
+        <div class="floating-shape shape-3"></div>
+        <div class="floating-shape shape-4"></div>
+        <div class="gradient-glow glow-1"></div>
+        <div class="gradient-glow glow-2"></div>
+      </div>
+
+      <div class="container hero-container">
+        <div class="hero-content" data-animate="fade-up">
+          <p class="hero-greeting">Hello, I'm</p>
+          <h1 class="hero-name">Nouran Waheeb</h1>
+          <div class="hero-titles">
+            <p class="hero-title typing-text" id="typingText"></p>
+          </div>
+          <p class="hero-tagline">
+            Building mobile applications with Flutter that prioritize simplicity, scalability, and maintainability.
+          </p>
+          <div class="hero-actions">
+            <a href="assets/cv/Nouran_Waheeb_CV.pdf" class="btn btn-primary" download>
+              <i class="fas fa-download" aria-hidden="true"></i> Download CV
+            </a>
+            <a href="#contact" class="btn btn-outline">
+              <i class="fas fa-envelope" aria-hidden="true"></i> Contact Me
+            </a>
+          </div>
+          <div class="hero-social">
+            <a href="https://www.linkedin.com/in/nouran-waheeb-790a66357" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="LinkedIn">
+              <i class="fab fa-linkedin-in"></i>
+            </a>
+            <a href="https://github.com/nouran-waheeb" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="GitHub">
+              <i class="fab fa-github"></i>
+            </a>
+            <a href="mailto:nouranwaheeb1@gmail.com" class="social-link" aria-label="Email">
+              <i class="fas fa-envelope"></i>
+            </a>
+          </div>
+        </div>
+
+        <div class="hero-image-wrapper" data-animate="fade-left">
+          <div class="hero-image-glow"></div>
+          <div class="hero-image-frame">
+            <img src="assets/images/profile.svg" alt="Nouran Waheeb - Flutter Mobile Developer" class="hero-image" width="400" height="400" loading="eager">
+          </div>
+          <div class="hero-badge">
+            <i class="fas fa-code"></i>
+            <span>Flutter Dev</span>
+          </div>
+        </div>
+      </div>
+
+      <a href="#about" class="scroll-indicator" aria-label="Scroll to about section">
+        <span class="scroll-indicator-text">Scroll</span>
+        <div class="scroll-indicator-mouse">
+          <div class="scroll-indicator-wheel"></div>
+        </div>
+      </a>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="about section" aria-label="About Me">
+      <div class="container">
+        <div class="section-header" data-animate="fade-up">
+          <span class="section-tag">Get to Know Me</span>
+          <h2 class="section-title">About Me</h2>
+          <div class="section-line"></div>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-content" data-animate="fade-right">
+            <p class="about-text">
+              I'm <strong>Nouran Waheeb</strong>, a Computer Science student specializing in Software Engineering at Sadat Academy for Management Sciences.
+            </p>
+            <p class="about-text">
+              I'm currently completing my third year and preparing to enter my final fourth year.
+            </p>
+            <p class="about-text">
+              I specialize in developing cross-platform mobile applications using Flutter and Dart, with a strong focus on creating user-friendly experiences and building applications that remain maintainable and scalable as products grow.
+            </p>
+            <p class="about-text">
+              Currently, I am enrolled in the <strong>Digital Egypt Pioneers Initiative (DEPI)</strong> in the Software Development – Cross Platform Mobile App Developer track, where I continue to strengthen my software development and mobile engineering skills.
+            </p>
+            <p class="about-text">
+              In addition, I completed an internship at <strong>CIB Bank</strong>, which provided valuable exposure to professional work environments, collaboration, and organizational workflows.
+            </p>
+            <p class="about-text">
+              I enjoy working on products where user experience, clean architecture, and thoughtful design decisions matter as much as functionality.
+            </p>
+
+            <blockquote class="about-quote">
+              <i class="fas fa-quote-left quote-icon" aria-hidden="true"></i>
+              "I design and develop mobile apps with Flutter that feel simple to use, scale smoothly, and stay maintainable as the product grows."
+            </blockquote>
+          </div>
+
+          <div class="about-sidebar" data-animate="fade-left">
+            <div class="glass-card usp-card">
+              <h3 class="card-title"><i class="fas fa-star"></i> Unique Selling Points</h3>
+              <ul class="usp-list">
+                <li><i class="fas fa-check-circle"></i> Flutter Development</li>
+                <li><i class="fas fa-check-circle"></i> Software Engineering Mindset</li>
+                <li><i class="fas fa-check-circle"></i> Clean Architecture Focus</li>
+                <li><i class="fas fa-check-circle"></i> Scalable Applications</li>
+                <li><i class="fas fa-check-circle"></i> User-Centered Design</li>
+              </ul>
+            </div>
+
+            <div class="glass-card values-card">
+              <h3 class="card-title"><i class="fas fa-heart"></i> Core Values</h3>
+              <div class="values-tags">
+                <span class="value-tag">Simplicity</span>
+                <span class="value-tag">Maintainability</span>
+                <span class="value-tag">User Empathy</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="stats-grid" data-animate="fade-up">
+          <div class="stat-card glass-card">
+            <div class="stat-icon"><i class="fas fa-graduation-cap"></i></div>
+            <span class="stat-number" data-target="3">0</span><span class="stat-suffix">+</span>
+            <p class="stat-label">Years Academic Experience</p>
+          </div>
+          <div class="stat-card glass-card">
+            <div class="stat-icon"><i class="fas fa-laptop-code"></i></div>
+            <span class="stat-number" data-target="1">0</span>
+            <p class="stat-label">DEPI Trainee</p>
+          </div>
+          <div class="stat-card glass-card">
+            <div class="stat-icon"><i class="fab fa-aws"></i></div>
+            <span class="stat-number" data-target="2">0</span>
+            <p class="stat-label">AWS Certified Learner</p>
+          </div>
+          <div class="stat-card glass-card">
+            <div class="stat-icon"><i class="fas fa-mobile-alt"></i></div>
+            <span class="stat-number" data-target="1">0</span>
+            <p class="stat-label">Flutter Developer</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- EDUCATION & CERTIFICATIONS -->
+    <section id="education" class="education section" aria-label="Education and Certifications">
+      <div class="container">
+        <div class="section-header" data-animate="fade-up">
+          <span class="section-tag">My Journey</span>
+          <h2 class="section-title">Education & Certifications</h2>
+          <div class="section-line"></div>
+        </div>
+
+        <div class="timeline">
+          <div class="timeline-item" data-animate="fade-right">
+            <div class="timeline-marker"><i class="fas fa-university"></i></div>
+            <div class="timeline-content glass-card">
+              <span class="timeline-date">2022 — Present</span>
+              <h3 class="timeline-title">Sadat Academy for Management Sciences</h3>
+              <p class="timeline-subtitle">Bachelor's Degree in Computer Science</p>
+              <div class="timeline-details">
+                <span class="detail-badge">Major: Software Engineering</span>
+                <span class="detail-badge status-active">Third Year (Entering Fourth Year)</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="timeline-item" data-animate="fade-left">
+            <div class="timeline-marker"><i class="fas fa-rocket"></i></div>
+            <div class="timeline-content glass-card">
+              <span class="timeline-date">2024 — Present</span>
+              <h3 class="timeline-title">Digital Egypt Pioneers Initiative (DEPI)</h3>
+              <p class="timeline-subtitle">Software Development – Cross Platform Mobile App Developer</p>
+              <div class="timeline-details">
+                <span class="detail-badge status-active">Currently Enrolled</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="timeline-item" data-animate="fade-right">
+            <div class="timeline-marker"><i class="fas fa-briefcase"></i></div>
+            <div class="timeline-content glass-card">
+              <span class="timeline-date">Internship</span>
+              <h3 class="timeline-title">CIB Bank Internship</h3>
+              <p class="timeline-subtitle">Professional Internship Program</p>
+              <div class="timeline-details">
+                <span class="detail-badge status-completed">Completed</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Certification Gallery -->
+        <div class="cert-section" data-animate="fade-up">
+          <h3 class="subsection-title"><i class="fas fa-certificate"></i> Certification Gallery</h3>
+          <div class="cert-grid">
+            <article class="cert-card glass-card">
+              <div class="cert-preview">
+                <img src="assets/images/cert-aws-foundations.svg" alt="AWS Academy Cloud Foundations Certificate" loading="lazy">
+                <div class="cert-overlay">
+                  <a href="https://drive.google.com/file/d/PLACEHOLDER_AWS_FOUNDATIONS/view" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-primary">
+                    <i class="fas fa-external-link-alt"></i> View Certificate
+                  </a>
+                </div>
+              </div>
+              <div class="cert-info">
+                <h4 class="cert-title">AWS Academy Cloud Foundations</h4>
+                <p class="cert-meta"><i class="fas fa-clock"></i> 20 Hours · Certificate Earned</p>
+                <p class="cert-date"><i class="fas fa-calendar"></i> Issued: May 14, 2025</p>
+              </div>
+            </article>
+
+            <article class="cert-card glass-card">
+              <div class="cert-preview">
+                <img src="assets/images/cert-aws-architecting.svg" alt="AWS Academy Cloud Architecting Badge" loading="lazy">
+                <div class="cert-overlay">
+                  <a href="https://drive.google.com/file/d/PLACEHOLDER_AWS_ARCHITECTING/view" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-primary">
+                    <i class="fas fa-external-link-alt"></i> View Certificate
+                  </a>
+                </div>
+              </div>
+              <div class="cert-info">
+                <h4 class="cert-title">AWS Academy Cloud Architecting</h4>
+                <p class="cert-meta"><i class="fas fa-clock"></i> 60 Hours · Training Badge Earned</p>
+                <p class="cert-date"><i class="fas fa-calendar"></i> Issued: December 23, 2025</p>
+              </div>
+            </article>
+
+            <article class="cert-card glass-card">
+              <div class="cert-preview">
+                <img src="assets/images/cert-cib-internship.svg" alt="CIB Bank Internship Certificate" loading="lazy">
+                <div class="cert-overlay">
+                  <a href="https://drive.google.com/file/d/PLACEHOLDER_CIB/view" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-primary">
+                    <i class="fas fa-external-link-alt"></i> View Certificate
+                  </a>
+                </div>
+              </div>
+              <div class="cert-info">
+                <h4 class="cert-title">CIB Bank Internship Certificate</h4>
+                <p class="cert-meta"><i class="fas fa-building"></i> Professional Internship</p>
+                <p class="cert-date"><i class="fas fa-calendar"></i> Completed</p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section id="skills" class="skills section" aria-label="Skills">
+      <div class="container">
+        <div class="section-header" data-animate="fade-up">
+          <span class="section-tag">What I Know</span>
+          <h2 class="section-title">Skills & Expertise</h2>
+          <div class="section-line"></div>
+        </div>
+
+        <div class="skills-grid">
+          <div class="skill-category glass-card" data-animate="fade-up" data-delay="0">
+            <div class="skill-category-header">
+              <i class="fas fa-mobile-alt"></i>
+              <h3>Mobile Development</h3>
+            </div>
+            <div class="skill-items">
+              <div class="skill-item">
+                <div class="skill-info"><span>Flutter</span><span>90%</span></div>
+                <div class="skill-bar"><div class="skill-progress" data-width="90"></div></div>
+              </div>
+              <div class="skill-item">
+                <div class="skill-info"><span>Dart</span><span>88%</span></div>
+                <div class="skill-bar"><div class="skill-progress" data-width="88"></div></div>
+              </div>
+              <div class="skill-item">
+                <div class="skill-info"><span>Cross-Platform Development</span><span>85%</span></div>
+                <div class="skill-bar"><div class="skill-progress" data-width="85"></div></div>
+              </div>
+              <div class="skill-item">
+                <div class="skill-info"><span>Mobile UI Development</span><span>87%</span></div>
+                <div class="skill-bar"><div class="skill-progress" data-width="87"></div></div>
+              </div>
+              <div class="skill-item">
+                <div class="skill-info"><span>Responsive Design</span><span>82%</span></div>
+                <div class="skill-bar"><div class="skill-progress" data-width="82"></div></div>
+              </div>
+              <div class="skill-item">
+                <div class="skill-info"><span>State Management</span><span>80%</span></div>
+                <div class="skill-bar"><div class="skill-progress" data-width="80"></div></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="skill-category glass-card" data-animate="fade-up" data-delay="100">
+            <div class="skill-category-header">
+              <i class="fas fa-server"></i>
+              <h3>Backend & Services</h3>
+            </div>
+            <div class="skill-items">
+              <div class="skill-item">
+                <div class="skill-info"><span>Firebase</span><span>78%</span></div>
+                <div class="skill-bar"><div class="skill-progress" data-width="78"></div></div>
+              </div>
+              <div class="skill-item">
+                <div class="skill-info"><span>REST APIs</span><span>75%</span></div>
+                <div class="skill-bar"><div class="skill-progress" data-width="75"></div></div>
+              </div>
+              <div class="skill-item">
+                <div class="skill-info"><span>Authentication</span><span>72%</span></div>
+                <div class="skill-bar"><div class="skill-progress" data-width="72"></div></div>
+              </div>
+              <div class="skill-item">
+                <div class="skill-info"><span>Cloud Integration</span><span>70%</span></div>
+                <div class="skill-bar"><div class="skill-progress" data-width="70"></div></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="skill-category glass-card" data-animate="fade-up" data-delay="200">
+            <div class="skill-category-header">
+              <i class="fab fa-aws"></i>
+              <h3>Cloud Technologies</h3>
+            </div>
+            <div class="skill-items">
+              <div class="skill-item">
+                <div class="skill-info"><span>AWS Cloud Foundations</span><span>75%</span></div>
+                <div class="skill-bar"><div class="skill-progress" data-width="75"></div></div>
+              </div>
+              <div class="skill-item">
+                <div class="skill-info"><span>AWS Architecture Fundamentals</span><span>70%</span></div>
+                <div class="skill-bar"><div class="skill-progress" data-width="70"></div></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="skill-category glass-card" data-animate="fade-up" data-delay="300">
+            <div class="skill-category-header">
+              <i class="fas fa-code"></i>
+              <h3>Software Engineering</h3>
+            </div>
+            <div class="skill-tags">
+              <span class="skill-tag">Object-Oriented Programming</span>
+              <span class="skill-tag">Software Development Principles</span>
+              <span class="skill-tag">Problem Solving</span>
+              <span class="skill-tag">Debugging</span>
+            </div>
+          </div>
+
+          <div class="skill-category glass-card" data-animate="fade-up" data-delay="400">
+            <div class="skill-category-header">
+              <i class="fas fa-tools"></i>
+              <h3>Tools</h3>
+            </div>
+            <div class="tools-grid">
+              <div class="tool-item"><i class="fab fa-android"></i><span>Android Studio</span></div>
+              <div class="tool-item"><i class="fas fa-code"></i><span>VS Code</span></div>
+              <div class="tool-item"><i class="fab fa-git-alt"></i><span>Git</span></div>
+              <div class="tool-item"><i class="fab fa-github"></i><span>GitHub</span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- EXPERIENCE -->
+    <section id="experience" class="experience section" aria-label="Work Experience">
+      <div class="container">
+        <div class="section-header" data-animate="fade-up">
+          <span class="section-tag">Career Path</span>
+          <h2 class="section-title">Work Experience</h2>
+          <div class="section-line"></div>
+        </div>
+
+        <div class="experience-timeline">
+          <div class="exp-item" data-animate="fade-right">
+            <div class="exp-marker current"></div>
+            <div class="exp-content glass-card">
+              <div class="exp-header">
+                <div>
+                  <h3 class="exp-title">DEPI Software Development Trainee</h3>
+                  <p class="exp-org">Digital Egypt Pioneers Initiative</p>
+                </div>
+                <span class="exp-badge current">Current</span>
+              </div>
+              <ul class="exp-list">
+                <li>Learning modern mobile development practices</li>
+                <li>Developing Flutter applications</li>
+                <li>Working with APIs</li>
+                <li>Integrating cloud-based services</li>
+                <li>Applying software engineering principles</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="exp-item" data-animate="fade-left">
+            <div class="exp-marker completed"></div>
+            <div class="exp-content glass-card">
+              <div class="exp-header">
+                <div>
+                  <h3 class="exp-title">CIB Bank Intern</h3>
+                  <p class="exp-org">Commercial International Bank</p>
+                </div>
+                <span class="exp-badge completed">Completed</span>
+              </div>
+              <ul class="exp-list">
+                <li>Worked in a professional environment</li>
+                <li>Improved communication and teamwork</li>
+                <li>Learned organizational workflows</li>
+                <li>Enhanced documentation skills</li>
+                <li>Gained exposure to industry standards</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SERVICES -->
+    <section id="services" class="services section" aria-label="Services">
+      <div class="container">
+        <div class="section-header" data-animate="fade-up">
+          <span class="section-tag">What I Offer</span>
+          <h2 class="section-title">Services</h2>
+          <div class="section-line"></div>
+        </div>
+
+        <div class="services-header" data-animate="fade-up">
+          <h3 class="services-main-title">Flutter Mobile App Development</h3>
+        </div>
+
+        <div class="services-grid">
+          <article class="service-card glass-card" data-animate="fade-up" data-delay="0">
+            <div class="service-icon"><i class="fas fa-mobile-alt"></i></div>
+            <h4 class="service-title">Cross-Platform Apps</h4>
+            <p class="service-desc">Build mobile applications that run seamlessly on both iOS and Android from a single codebase.</p>
+            <button class="service-learn-more" data-service="cross-platform">Learn More <i class="fas fa-arrow-right"></i></button>
+          </article>
+
+          <article class="service-card glass-card" data-animate="fade-up" data-delay="100">
+            <div class="service-icon"><i class="fas fa-paint-brush"></i></div>
+            <h4 class="service-title">Responsive UI</h4>
+            <p class="service-desc">Implement beautiful, responsive user interfaces that adapt to any screen size and device.</p>
+            <button class="service-learn-more" data-service="responsive-ui">Learn More <i class="fas fa-arrow-right"></i></button>
+          </article>
+
+          <article class="service-card glass-card" data-animate="fade-up" data-delay="200">
+            <div class="service-icon"><i class="fas fa-fire"></i></div>
+            <h4 class="service-title">Firebase Integration</h4>
+            <p class="service-desc">Connect your app to Firebase for authentication, real-time database, and cloud storage.</p>
+            <button class="service-learn-more" data-service="firebase">Learn More <i class="fas fa-arrow-right"></i></button>
+          </article>
+
+          <article class="service-card glass-card" data-animate="fade-up" data-delay="300">
+            <div class="service-icon"><i class="fas fa-plug"></i></div>
+            <h4 class="service-title">REST API Integration</h4>
+            <p class="service-desc">Seamlessly integrate third-party APIs and backend services into your mobile application.</p>
+            <button class="service-learn-more" data-service="rest-api">Learn More <i class="fas fa-arrow-right"></i></button>
+          </article>
+
+          <article class="service-card glass-card" data-animate="fade-up" data-delay="400">
+            <div class="service-icon"><i class="fas fa-wrench"></i></div>
+            <h4 class="service-title">App Maintenance</h4>
+            <p class="service-desc">Keep your application up-to-date, bug-free, and running smoothly with ongoing support.</p>
+            <button class="service-learn-more" data-service="maintenance">Learn More <i class="fas fa-arrow-right"></i></button>
+          </article>
+
+          <article class="service-card glass-card" data-animate="fade-up" data-delay="500">
+            <div class="service-icon"><i class="fas fa-tachometer-alt"></i></div>
+            <h4 class="service-title">Performance Optimization</h4>
+            <p class="service-desc">Optimize app performance for faster load times, smoother animations, and better user experience.</p>
+            <button class="service-learn-more" data-service="performance">Learn More <i class="fas fa-arrow-right"></i></button>
+          </article>
+
+          <article class="service-card glass-card" data-animate="fade-up" data-delay="600">
+            <div class="service-icon"><i class="fas fa-magic"></i></div>
+            <h4 class="service-title">UI Modernization</h4>
+            <p class="service-desc">Refresh and modernize existing app interfaces with contemporary design patterns and animations.</p>
+            <button class="service-learn-more" data-service="ui-modernization">Learn More <i class="fas fa-arrow-right"></i></button>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section id="projects" class="projects section" aria-label="Projects">
+      <div class="container">
+        <div class="section-header" data-animate="fade-up">
+          <span class="section-tag">My Work</span>
+          <h2 class="section-title">Featured Projects</h2>
+          <div class="section-line"></div>
+        </div>
+
+        <div class="project-filters" data-animate="fade-up">
+          <button class="filter-btn active" data-filter="all">All</button>
+          <button class="filter-btn" data-filter="flutter">Flutter</button>
+          <button class="filter-btn" data-filter="mobile">Mobile</button>
+        </div>
+
+        <div class="projects-grid">
+          <article class="project-card glass-card" data-animate="fade-up" data-category="flutter mobile" data-project="metro-app">
+            <div class="project-image">
+              <img src="assets/images/metro-app-1.svg" alt="Metro App Screenshot" loading="lazy">
+              <div class="project-overlay">
+                <button class="project-view-btn" aria-label="View Metro App details">
+                  <i class="fas fa-eye"></i> View Project
+                </button>
+              </div>
+            </div>
+            <div class="project-info">
+              <span class="project-category">Flutter Mobile Application</span>
+              <h3 class="project-title">Metro App</h3>
+              <p class="project-desc">A mobile application focused on practical software engineering principles, responsive design, and user-friendly experience.</p>
+              <div class="project-tech">
+                <span class="tech-tag">Flutter</span>
+                <span class="tech-tag">Dart</span>
+              </div>
+              <div class="project-links">
+                <a href="https://github.com/nouran-waheeb" target="_blank" rel="noopener noreferrer" class="project-link"><i class="fab fa-github"></i></a>
+                <a href="#" target="_blank" rel="noopener noreferrer" class="project-link"><i class="fas fa-external-link-alt"></i></a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ACHIEVEMENTS -->
+    <section id="achievements" class="achievements section" aria-label="Achievements">
+      <div class="container">
+        <div class="section-header" data-animate="fade-up">
+          <span class="section-tag">Milestones</span>
+          <h2 class="section-title">Achievements</h2>
+          <div class="section-line"></div>
+        </div>
+
+        <div class="achievements-grid">
+          <div class="achievement-card glass-card" data-animate="fade-up" data-delay="0">
+            <div class="achievement-icon"><i class="fas fa-rocket"></i></div>
+            <h3 class="achievement-title">DEPI Acceptance</h3>
+            <p class="achievement-desc">Accepted into DEPI Software Development Track</p>
+          </div>
+          <div class="achievement-card glass-card" data-animate="fade-up" data-delay="100">
+            <div class="achievement-icon"><i class="fab fa-aws"></i></div>
+            <h3 class="achievement-title">AWS Cloud Foundations</h3>
+            <p class="achievement-desc">AWS Academy Cloud Foundations Certificate</p>
+          </div>
+          <div class="achievement-card glass-card" data-animate="fade-up" data-delay="200">
+            <div class="achievement-icon"><i class="fas fa-award"></i></div>
+            <h3 class="achievement-title">AWS Architecting Badge</h3>
+            <p class="achievement-desc">AWS Academy Cloud Architecting Training Badge</p>
+          </div>
+          <div class="achievement-card glass-card" data-animate="fade-up" data-delay="300">
+            <div class="achievement-icon"><i class="fas fa-building"></i></div>
+            <h3 class="achievement-title">CIB Internship</h3>
+            <p class="achievement-desc">Completed CIB Bank Internship Program</p>
+          </div>
+          <div class="achievement-card glass-card" data-animate="fade-up" data-delay="400">
+            <div class="achievement-icon"><i class="fas fa-mobile-alt"></i></div>
+            <h3 class="achievement-title">Flutter Specialist</h3>
+            <p class="achievement-desc">Specializing in Flutter Mobile Development</p>
+          </div>
+        </div>
+
+        <div class="milestone-counter" data-animate="fade-up">
+          <div class="milestone-item">
+            <span class="milestone-number" data-target="5">0</span>
+            <span class="milestone-label">Key Achievements</span>
+          </div>
+          <div class="milestone-item">
+            <span class="milestone-number" data-target="2">0</span>
+            <span class="milestone-label">AWS Certifications</span>
+          </div>
+          <div class="milestone-item">
+            <span class="milestone-number" data-target="1">0</span>
+            <span class="milestone-label">Internship Completed</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TESTIMONIALS -->
+    <section id="testimonials" class="testimonials section" aria-label="Testimonials">
+      <div class="container">
+        <div class="section-header" data-animate="fade-up">
+          <span class="section-tag">What People Say</span>
+          <h2 class="section-title">Testimonials</h2>
+          <div class="section-line"></div>
+        </div>
+
+        <div class="testimonial-carousel" data-animate="fade-up">
+          <div class="testimonial-track" id="testimonialTrack">
+            <article class="testimonial-card glass-card active">
+              <div class="testimonial-stars">
+                <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+              </div>
+              <p class="testimonial-text">"Nouran demonstrates exceptional dedication to mobile development. Her Flutter applications showcase clean architecture and thoughtful user experience design. A promising developer with strong engineering fundamentals."</p>
+              <div class="testimonial-author">
+                <img src="assets/images/testimonial-1.svg" alt="Ahmed Hassan" class="testimonial-avatar" loading="lazy">
+                <div>
+                  <h4 class="testimonial-name">Ahmed Hassan</h4>
+                  <p class="testimonial-role">Senior Software Engineer, DEPI Mentor</p>
+                </div>
+              </div>
+            </article>
+
+            <article class="testimonial-card glass-card">
+              <div class="testimonial-stars">
+                <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+              </div>
+              <p class="testimonial-text">"During her internship, Nouran showed remarkable professionalism and eagerness to learn. She adapted quickly to our workflows and contributed positively to team collaboration. Highly recommended."</p>
+              <div class="testimonial-author">
+                <img src="assets/images/testimonial-2.svg" alt="Sarah Mohamed" class="testimonial-avatar" loading="lazy">
+                <div>
+                  <h4 class="testimonial-name">Sarah Mohamed</h4>
+                  <p class="testimonial-role">Team Lead, CIB Bank</p>
+                </div>
+              </div>
+            </article>
+
+            <article class="testimonial-card glass-card">
+              <div class="testimonial-stars">
+                <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i>
+              </div>
+              <p class="testimonial-text">"Nouran's approach to Flutter development emphasizes scalability and maintainability — qualities that set her apart. She builds apps that are not just functional but thoughtfully engineered for long-term growth."</p>
+              <div class="testimonial-author">
+                <img src="assets/images/testimonial-3.svg" alt="Omar El-Sayed" class="testimonial-avatar" loading="lazy">
+                <div>
+                  <h4 class="testimonial-name">Omar El-Sayed</h4>
+                  <p class="testimonial-role">Mobile Development Instructor</p>
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <div class="testimonial-controls">
+            <button class="testimonial-btn prev" id="testimonialPrev" aria-label="Previous testimonial">
+              <i class="fas fa-chevron-left"></i>
+            </button>
+            <div class="testimonial-dots" id="testimonialDots">
+              <button class="dot active" data-index="0" aria-label="Testimonial 1"></button>
+              <button class="dot" data-index="1" aria-label="Testimonial 2"></button>
+              <button class="dot" data-index="2" aria-label="Testimonial 3"></button>
+            </div>
+            <button class="testimonial-btn next" id="testimonialNext" aria-label="Next testimonial">
+              <i class="fas fa-chevron-right"></i>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="contact section" aria-label="Contact">
+      <div class="container">
+        <div class="section-header" data-animate="fade-up">
+          <span class="section-tag">Get In Touch</span>
+          <h2 class="section-title">Let's Build Something Meaningful Together</h2>
+          <div class="section-line"></div>
+        </div>
+
+        <p class="contact-intro" data-animate="fade-up">
+          I'm always excited to connect with fellow developers, recruiters, mentors, and organizations interested in software engineering and mobile application development.
+        </p>
+
+        <div class="contact-grid">
+          <div class="contact-info" data-animate="fade-right">
+            <div class="contact-cards">
+              <a href="mailto:nouranwaheeb1@gmail.com" class="contact-card glass-card">
+                <i class="fas fa-envelope"></i>
+                <div>
+                  <span class="contact-label">Email</span>
+                  <span class="contact-value">nouranwaheeb1@gmail.com</span>
+                </div>
+              </a>
+              <a href="https://www.linkedin.com/in/nouran-waheeb-790a66357" target="_blank" rel="noopener noreferrer" class="contact-card glass-card">
+                <i class="fab fa-linkedin-in"></i>
+                <div>
+                  <span class="contact-label">LinkedIn</span>
+                  <span class="contact-value">nouran-waheeb</span>
+                </div>
+              </a>
+              <a href="https://github.com/nouran-waheeb" target="_blank" rel="noopener noreferrer" class="contact-card glass-card">
+                <i class="fab fa-github"></i>
+                <div>
+                  <span class="contact-label">GitHub</span>
+                  <span class="contact-value">nouran-waheeb</span>
+                </div>
+              </a>
+            </div>
+
+            <div class="contact-actions">
+              <a href="assets/cv/Nouran_Waheeb_CV.pdf" class="btn btn-primary" download>
+                <i class="fas fa-download"></i> Download CV
+              </a>
+              <a href="mailto:nouranwaheeb1@gmail.com" class="btn btn-outline">
+                <i class="fas fa-paper-plane"></i> Send Email
+              </a>
+              <a href="https://www.linkedin.com/in/nouran-waheeb-790a66357" target="_blank" rel="noopener noreferrer" class="btn btn-outline">
+                <i class="fab fa-linkedin-in"></i> Visit LinkedIn
+              </a>
+              <a href="https://github.com/nouran-waheeb" target="_blank" rel="noopener noreferrer" class="btn btn-outline">
+                <i class="fab fa-github"></i> View GitHub
+              </a>
+            </div>
+          </div>
+
+          <form class="contact-form glass-card" id="contactForm" data-animate="fade-left" novalidate>
+            <h3 class="form-title">Send a Message</h3>
+            <div class="form-group">
+              <label for="name">Full Name</label>
+              <input type="text" id="name" name="name" placeholder="Your name" required autocomplete="name">
+            </div>
+            <div class="form-group">
+              <label for="email">Email Address</label>
+              <input type="email" id="email" name="email" placeholder="your@email.com" required autocomplete="email">
+            </div>
+            <div class="form-group">
+              <label for="subject">Subject</label>
+              <input type="text" id="subject" name="subject" placeholder="Project inquiry" required>
+            </div>
+            <div class="form-group">
+              <label for="message">Message</label>
+              <textarea id="message" name="message" rows="5" placeholder="Tell me about your project..." required></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary btn-full">
+              <i class="fas fa-paper-plane"></i> Send Message
+            </button>
+            <p class="form-status" id="formStatus" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-container">
+      <div class="footer-brand">
+        <span class="logo-text">NW</span>
+        <p>Building meaningful mobile experiences with Flutter.</p>
+      </div>
+      <div class="footer-links">
+        <a href="#about">About</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+      </div>
+      <div class="footer-social">
+        <a href="https://github.com/nouran-waheeb" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><i class="fab fa-github"></i></a>
+        <a href="https://www.linkedin.com/in/nouran-waheeb-790a66357" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+        <a href="mailto:nouranwaheeb1@gmail.com" aria-label="Email"><i class="fas fa-envelope"></i></a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2025 Nouran Waheeb. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <!-- Back to Top -->
+  <button class="back-to-top" id="backToTop" aria-label="Back to top">
+    <i class="fas fa-arrow-up"></i>
+  </button>
+
+  <!-- Project Modal -->
+  <div class="modal" id="projectModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle" hidden>
+    <div class="modal-overlay"></div>
+    <div class="modal-content glass-card">
+      <button class="modal-close" id="modalClose" aria-label="Close modal">
+        <i class="fas fa-times"></i>
+      </button>
+      <div class="modal-body" id="modalBody"></div>
+    </div>
+  </div>
+
+  <!-- Service Modal -->
+  <div class="modal" id="serviceModal" role="dialog" aria-modal="true" aria-labelledby="serviceModalTitle" hidden>
+    <div class="modal-overlay"></div>
+    <div class="modal-content glass-card modal-content--sm">
+      <button class="modal-close" id="serviceModalClose" aria-label="Close modal">
+        <i class="fas fa-times"></i>
+      </button>
+      <div class="modal-body" id="serviceModalBody"></div>
+    </div>
+  </div>
+
+  <script src="js/main.js" defer></script>
+</body>
+</html>
